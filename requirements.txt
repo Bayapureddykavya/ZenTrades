@@ -1,0 +1,8 @@
+# Since the pipeline is designed to be zero-cost, fully local, and Python-native,
+# it relies exclusively on the Python Standard Library (e.g., sqlite3, re, json, pathlib).
+#
+# No external dependencies are required to run the core pipeline.
+#
+# Optional testing/linting tools:
+pytest==8.0.0
+black==24.2.0

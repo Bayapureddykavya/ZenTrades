@@ -1,0 +1,23 @@
+{
+    "account_id": "alpha_fire_protection",
+    "company_name": "Alpha Fire Protection",
+    "business_hours": {
+        "raw": "monday to friday 9 am to 6 pm"
+    },
+    "office_address": null,
+    "services_supported": [
+        "Sprinkler",
+        "Fire Alarm"
+    ],
+    "emergency_definition": [
+        "Caller states emergency condition"
+    ],
+    "emergency_routing_rules": {},
+    "non_emergency_routing_rules": {},
+    "call_transfer_rules": {},
+    "integration_constraints": [
+        "never put callers on hold for more than 2 minutes."
+    ],
+    "questions_or_unknowns": [],
+    "notes": ""
+}

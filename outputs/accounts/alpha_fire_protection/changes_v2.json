@@ -1,0 +1,18 @@
+{
+    "business_hours": {
+        "old": {
+            "raw": "monday to friday 8 am to 5 pm"
+        },
+        "new": {
+            "raw": "monday to friday 9 am to 6 pm"
+        }
+    },
+    "integration_constraints": {
+        "old": [
+            "never create sprinkler jobs in servicetrade."
+        ],
+        "new": [
+            "never put callers on hold for more than 2 minutes."
+        ]
+    }
+}

@@ -1,0 +1,23 @@
+{
+    "account_id": "alpha_fire_protection",
+    "company_name": "Alpha Fire Protection",
+    "business_hours": {
+        "raw": "monday to friday 8 am to 5 pm"
+    },
+    "office_address": null,
+    "services_supported": [
+        "Sprinkler",
+        "Fire Alarm"
+    ],
+    "emergency_definition": [
+        "Caller states emergency condition"
+    ],
+    "emergency_routing_rules": {},
+    "non_emergency_routing_rules": {},
+    "call_transfer_rules": {},
+    "integration_constraints": [
+        "never create sprinkler jobs in servicetrade."
+    ],
+    "questions_or_unknowns": [],
+    "notes": ""
+}
